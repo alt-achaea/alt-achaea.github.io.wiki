@@ -1,7 +1,7 @@
 | Class | Active or Passive Curing | Attack Hindering | Cure Blocking |
 | ---- | ---- | ---- | ---- |
 | Apostate | | clumsiness | |
-| Alchemist | | | stupidity |
+| Alchemist | Active (salt) | | stupidity |
 | Shaman | | clumsiness | selarnia |
 | Serpent | | clumsiness | weariness |
 | Psion | | clumsiness | confusion |
@@ -15,7 +15,7 @@
 | Sentinel | | clumsiness | weariness |
 | Druid | | weariness |
 | Priest | | weariness | |
-| Pariah | | weariness | |
+| Pariah | Passive (leech) | weariness | |
 | Occultist | | weariness | paralysis |
 | Sylvan | | confusion | |
 | Magi | active (bloodboil) | confusion | haemophilia | 
