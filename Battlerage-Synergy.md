@@ -6,7 +6,8 @@ Each class has a set of battlerage skills, generally summarised as:
  * strip shield
  * burst damage attack if denizen has affliction(s)
 
-`classRageTable = {
+`
+classRageTable = {
  
 -- Needs double checking
 -- Need names of fire affliction attacks
@@ -311,4 +312,5 @@ Each class has a set of battlerage skills, generally summarised as:
         {boostedby          = "Alchemist", "Blademaster", "Druid", "Occultist", "Unnamable", "Gold Dragon", "Air"},
         {boosts             = "Bard", "Paladin", "Priest", "Black Dragon", "Red Dragon", "Earth"},
  
-}`
+}
+`
