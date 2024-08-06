@@ -6,11 +6,12 @@ Each class has a set of battlerage skills, generally summarised as:
  * strip shield
  * burst damage attack if denizen has affliction(s)
 
-`
+```lua
 classRageTable = {
  
 -- Needs double checking
 -- Need names of fire affliction attacks
+-- From Atul @ Achaea, Sep 2022
  
     alchemist = 
         {rageatk1           = "Cadmium"}, 
@@ -313,4 +314,4 @@ classRageTable = {
         {boosts             = "Bard", "Paladin", "Priest", "Black Dragon", "Red Dragon", "Earth"},
  
 }
-`
+```
