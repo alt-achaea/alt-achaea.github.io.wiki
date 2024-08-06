@@ -1,10 +1,5 @@
 
-Each class has a set of battlerage skills, generally summarised as:
-
- * two damage attacks
- * two affliction attacks
- * strip shield
- * burst damage attack if denizen has affliction(s)
+This is an example lua table listing different battlerage requirements to land those big damage boosted attacks.
 
 ```lua
 classRageTable = {
