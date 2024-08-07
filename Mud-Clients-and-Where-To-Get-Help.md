@@ -15,6 +15,7 @@ You can JOIN MUDLET in Achaea to join the mudlet support clan.
 [https://www.ironrealms.com/the-nexus-client/](https://www.ironrealms.com/the-nexus-client/)
 
 Nexus is the IRE client, supported both in a web browser and as mobile/tablet applications.
+This is the client you're using when you play Achaea via the Achaea website at [https://achaea.com/](https://achaea.com/).
 
 You can JOIN NEXUS in Achaea to join the nexus support clan.
 
