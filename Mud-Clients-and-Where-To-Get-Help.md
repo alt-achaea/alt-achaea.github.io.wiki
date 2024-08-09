@@ -24,3 +24,9 @@ You can JOIN NEXUS in Achaea to join the nexus support clan.
 [https://tintin.mudhalla.net/](https://tintin.mudhalla.net/)
 
 TinTin++ is another cross platform MUD client that runs on both desktop and mobile operating systems.
+
+## Chat Tabs
+
+[https://github.com/TheLastDarkthorne/AchaeaChatTabs](https://github.com/TheLastDarkthorne/AchaeaChatTabs)
+
+Erikka's chat tabs scripts, including logging for each chat tab.
