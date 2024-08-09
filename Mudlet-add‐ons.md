@@ -27,3 +27,9 @@ Origin is a newer system by Orinna. It's small and lightweight. Reach out in-gam
 [https://www.dropbox.com/scl/fo/04ci9tq4rivks1r4oar37/ABxzEVpvvrBvjv9V4IYc2s0?rlkey=kyu53u5f96w5ra05xkkvujd3d&e=2&dl=0](https://www.dropbox.com/scl/fo/04ci9tq4rivks1r4oar37/ABxzEVpvvrBvjv9V4IYc2s0?rlkey=kyu53u5f96w5ra05xkkvujd3d&e=2&dl=0)
 
 AK is a target affliction tracker. It's useful for building smarter attacks with.
+
+## ZGui
+
+[https://github.com/DigitalWarzone/zGUI](https://github.com/DigitalWarzone/zGUI)
+
+Adjustable window system for mudlet.
