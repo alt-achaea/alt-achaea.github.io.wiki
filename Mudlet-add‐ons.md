@@ -33,3 +33,9 @@ AK is a target affliction tracker. It's useful for building smarter attacks with
 [https://github.com/DigitalWarzone/zGUI](https://github.com/DigitalWarzone/zGUI)
 
 Adjustable window system for mudlet.
+
+## Keneanungs bashing scripts
+
+A bashing / targeting setup for Mudlet.
+
+[https://achaeabashingscript.github.io/Bashing/](https://achaeabashingscript.github.io/Bashing/)
