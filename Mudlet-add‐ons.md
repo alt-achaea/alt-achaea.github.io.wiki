@@ -18,9 +18,9 @@ The Legacy system is a more recent built setup using server side curing, support
 
 There is a Legacy Discord; ask in-game for an invite.
 
-## Origin
+## Orion
 
-Origin is a newer system by Orinna. It's small and lightweight. Reach out in-game to Orinna for a Discord invite; the code is shared there!
+Orion is a newer system by Orinna. It's small and lightweight. Reach out in-game to Orinna for a Discord invite; the code is shared there!
 
 ## AK
 
