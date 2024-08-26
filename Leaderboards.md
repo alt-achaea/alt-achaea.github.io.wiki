@@ -1,0 +1,5 @@
+## Kill/Death Ratio Leaderboard
+
+[https://app.powerbi.com/view?r=eyJrIjoiMDdiNGM1YzEtNGIyNC00YmFjLWFkZjUtNmU2MDdkYzc4YjA1IiwidCI6IjlkMWIzNjEwLTlhYjAtNDJkNS05M2FhLTQ2MTUwZDcyM2Q4NyIsImMiOjF9](https://app.powerbi.com/view?r=eyJrIjoiMDdiNGM1YzEtNGIyNC00YmFjLWFkZjUtNmU2MDdkYzc4YjA1IiwidCI6IjlkMWIzNjEwLTlhYjAtNDJkNS05M2FhLTQ2MTUwZDcyM2Q4NyIsImMiOjF9)
+
+Thanks to Thaisen for it!
