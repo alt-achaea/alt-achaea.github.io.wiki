@@ -39,3 +39,9 @@ Adjustable window system for mudlet.
 A bashing / targeting setup for Mudlet.
 
 [https://achaeabashingscript.github.io/Bashing/](https://achaeabashingscript.github.io/Bashing/)
+
+## Generic Highlighter
+
+[https://github.com/demonnic/Highlighter](https://github.com/demonnic/Highlighter)
+
+A generic text highlighter, useful for highlighting city/org names and other things!
