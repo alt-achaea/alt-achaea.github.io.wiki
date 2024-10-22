@@ -45,3 +45,9 @@ A bashing / targeting setup for Mudlet.
 [https://github.com/demonnic/Highlighter](https://github.com/demonnic/Highlighter)
 
 A generic text highlighter, useful for highlighting city/org names and other things!
+
+## Orator
+
+[https://github.com/thetysel/orator](https://github.com/thetysel/orator)
+
+A scripted oration management system meant to provide an immersive experience for running in-game Achaean rituals, orations, plays, presentations, meetings, and more.
