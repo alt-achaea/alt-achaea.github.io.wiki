@@ -1,16 +1,26 @@
 ## The short version
 
+### Editing
+
 * Get an editor that lets you view explicit formatting/spaces. I suggest Notepad++ on Windows.
 * Configure it to show whitespace/tab - Menu "View", "Show Symbol", "Show Whitespace and TAB". It'll show up as yellow dots (whitespace) and yellow bars (tab).
 * Create your wonderful text, making sure you stop every line at column 80 or before.
 * Don't use tabs, use spaces.
 * Don't leave spaces at the end of lines! Make sure you don't have anything after column 80, and yes this includes tabs/spaces. (See? This is why you want to see the whitespace/tab characters.)
 * Save it when you're done.
+
+### Copy/pasting into the MUD
+
 * There's second/third hand reports that mudlet's editor can mess with spaces even when copy/paste'ing, so use nexus to do the editing?
 * Pop open the editor in nexus
 * copy paste
 * Save
 * Check your scroll in-game!
+
+### If you're copy/pasting into the game itself, and not an in-client editor)
+
+* Either disable all of your aliases/system first, so your client/achaea doesn't substitute things
+* .. or make sure each of your lines starts with a space, so it doesn't trigger alias matching.
 
 ## The long version
 
