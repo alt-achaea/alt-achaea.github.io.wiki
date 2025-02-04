@@ -1,4 +1,7 @@
 
+## Mudlet's package repository
+
+Mudlet now has its own package repository! See [https://packages.mudlet.org/](https://packages.mudlet.org/) for more information.
 
 ## SVOF
 
